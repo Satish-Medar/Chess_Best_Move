@@ -1,0 +1,5 @@
+kagglehub
+python-chess
+scikit-learn
+joblib
+tqdm

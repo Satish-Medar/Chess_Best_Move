@@ -1,0 +1,25 @@
+# runtime
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# git
+.git/
+.gitignore
+
+# local heavy data
+data/
+tools/stockfish/stockfish.zip
+tools/stockfish/stockfish/src/
+tools/stockfish/stockfish/wiki/
+
+# notebooks
+*.ipynb
+
+# windows stuff
+Thumbs.db
+
+# keep model and app source
+!models/
+!models/chess_move_model_dual.pkl

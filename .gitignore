@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+
+# Data and local artifacts
+data/
+
+# Stockfish local binaries/source
+tools/
+
+# Keep only final deploy model; ignore all other checkpoints
+models/*
+!models/chess_move_model_dual.pkl
+
+# OS/editor
+Thumbs.db
+.DS_Store
+.vscode/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
